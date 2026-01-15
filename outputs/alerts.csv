@@ -1,0 +1,3 @@
+rule,severity,details
+BEACONING,HIGH,Repeated traffic to 20.189.173.10:443
+BEACONING,HIGH,Repeated traffic to 192.168.18.107:62975
